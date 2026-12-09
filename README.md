@@ -24,7 +24,7 @@ Módulo para Foundry VTT com arquétipos de mortos-vivos e licantropia para o si
 
 - Compêndios de feats, ações, efeitos, rituais e equipamentos dos três arquétipos, com automação por rule elements.
 - Journal com o texto do guia.
-- [Guia em PDF](https://github.com/Tacoberries/tacolicious-supreme-guide-to-inhumanity/releases/latest/download/Tacolicious-Supreme-Guide-to-Inhumanity.pdf) (última versão).
+- Guia em PDF: anexado a cada release, com a versão no nome do arquivo. A mais recente está em [Releases → Latest](https://github.com/Tacoberries/tacolicious-supreme-guide-to-inhumanity/releases/latest).
 
 ## Changelog
 
