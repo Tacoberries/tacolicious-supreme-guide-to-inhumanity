@@ -1,5 +1,43 @@
 # Changelog
 
+## v1.2 → v1.3
+
+### Vampire
+
+**Feats novos**
+
+- **Linha do Bloodfiend (feats de arquétipo):** Coagulate (6), Hardblood Bulwark (12), Crimson Thorns (14) e An Unfamiliar Banquet (18).
+- **Linha do Vileblood (feats de arquétipo):** Open the Vein (4), Wrathful Specters (6), Bloodtinge (8), Defile (12) e Vile Martyrdom (16).
+- **Feats de ancestralidade do vetalarana:** Borrowed Face (9), Corpseless Mind (13) e Unseen Mind (17).
+- **Skill feats:** Leechcraft (2, Medicine, todas as linhagens menos o vetalarana), Starving Strength (4, expert em Athletics) e Mirage Court (7, Vileblood, master em Deception ou Occultism).
+
+**Mudanças de tipo ou nível**
+
+- **Bloodfiend:** de arquétipo 4 para ancestralidade 1, exclusivo do moroi.
+- **Vileblood:** de arquétipo 6 para ancestralidade 1 (moroi, nosferatu, strigoi e vrykolakas).
+- **Bloodforge:** de 6 para 4. O Blood Plate já é criado levantado.
+- **Hardblood Arts:** de 14 para 10. Exige Bloodforge e ganhou o trait flourish.
+- **Stolen Secrets:** de skill feat 2 para ancestralidade 1 do vetalarana, sem exigir Occultism. Os benefícios duram até a próxima preparação diária e se acumulam entre vítimas.
+- **Tongues of the Dead:** de skill feat 7 para 4. O texto foi simplificado: o Drain Thoughts num cadáver de até uma semana (um mês no master, qualquer idade no legendary) responde uma pergunta, dá os benefícios do Stolen Secrets a quem o tiver e conta como stupefied 1 para saciar.
+- **Mystic Feed:** de ancestralidade 5 para skill feat 2. O alcance sobe para 60 pés no master.
+
+**Mudanças de regra**
+
+- **Sated:** basta impor um total de drained ou stupefied igual ao valor máximo base do nível, numa criatura ou somando várias.
+- **Bloodshed:** o sangramento do próprio vampiro também conta.
+- **Bloodfiend:** sem Bloodmerge. **Blood Debt** adianta cargas em troca de 1d6 de bleed persistente por carga no próprio vampiro, com os dados somando ao sangramento que ele já tenha. **Bloodletting** gasta cargas num acerto com ataque desarmado da Dedication ou blood weapon para causar 1d6 de bleed persistente por carga. A cura e a redução de drained foram para o Coagulate.
+- **Vileblood:** define o **vileblood damage**, a régua da linha: 1d8 spirit com o trait unholy, mais 1d8 no 4 e a cada 4 níveis, até 6d8 no 20. Atinge também criaturas unholy; criaturas holy que o sofrem ficam sickened 1, em vez de levar dano dobrado. A retaliação virou o **Profane Spray**: dispara com crítico de melee Strike que cause dano contundente, perfurante ou cortante e aplica a régua como dano persistente; enquanto durar, o alvo não reduz o sickened, e quem morde o sangue fica sickened mesmo sem ser holy.
+- **Custo da linha do Vileblood:** os feats cobram uma rolagem dos dados da régua como dano cortante, reduzido por resistência.
+- **Profanate:** custa uma rolagem dos dados da régua por arma; a arma profanada tem alcance de 15 pés e o próximo acerto causa o vileblood damage. A escolha de tipo de dano passou para o Bloodtinge.
+- **Forgotten Sin:** custo de abertura com o dobro dos dados da régua por arma; o fogo em área usa o triplo dos dados; o alcance das armas profanadas sobe de 15 para 30 pés.
+- **Dawnblood:** ajustado à régua; de dia, o vileblood damage tem o trait holy e deixa sickened as criaturas unholy.
+- **If You Acknowledge Any Gods…:** dispara ao sofrer dano que reduz o vampiro à metade do HP ou menos. O tamanho sobe uma categoria (até Huge) com +5 pés de alcance, ou o vampiro mantém o tamanho e ganha +30 de Speed. O +3 vale para ataque e dano com os desarmados da Dedication e para Athletics em Grapple e Feed. Sem restrição a ações de concentração e com fast healing normal. Enquanto não sated, quickened só para Feed. O uso extra de Vampiric Magic não exige sated.
+- **Choir of Blood:** sem restrição a ações de concentração.
+
+**Texto**
+
+- **Moon-Drinking Corpse e Formless Soul:** sem a referência à lenda no texto.
+
 ## v1.1 → v1.2
 
 ### Estrutura
