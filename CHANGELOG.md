@@ -9,7 +9,7 @@
 - **Linha do Bloodfiend (feats de arquétipo):** Coagulate (6), Hardblood Bulwark (12), Crimson Thorns (14) e An Unfamiliar Banquet (18).
 - **Linha do Vileblood (feats de arquétipo):** Open the Vein (4), Wrathful Specters (6), Bloodtinge (8), Defile (12) e Vile Martyrdom (16).
 - **Feats de ancestralidade do vetalarana:** Borrowed Face (9), Corpseless Mind (13) e Unseen Mind (17).
-- **Skill feats:** Leechcraft (2, Medicine, todas as linhagens menos o vetalarana), Starving Strength (4, expert em Athletics) e Mirage Court (7, Vileblood, master em Deception ou Occultism).
+- **Skill feats:** Leechcraft (2, Medicine, todas as linhagens menos o vetalarana), Starving Strength (4, expert em Athletics) Mirage Court (7, Vileblood, master em Deception ou Occultism) e Welcomed Embrace (7, Manipulative Charm, master em Diplomacy): Grapple com Diplomacy contra Will, com os traits emotion e mental; o Escape é contra o Diplomacy DC, e o Feed sobre a criatura agarrada assim também usa Diplomacy contra Will.
 
 **Mudanças de tipo ou nível**
 
@@ -33,10 +33,15 @@
 - **Dawnblood:** ajustado à régua; de dia, o vileblood damage tem o trait holy e deixa sickened as criaturas unholy.
 - **If You Acknowledge Any Gods…:** dispara ao sofrer dano que reduz o vampiro à metade do HP ou menos. O tamanho sobe uma categoria (até Huge) com +5 pés de alcance, ou o vampiro mantém o tamanho e ganha +30 de Speed. O +3 vale para ataque e dano com os desarmados da Dedication e para Athletics em Grapple e Feed. Sem restrição a ações de concentração e com fast healing normal. Enquanto não sated, quickened só para Feed. O uso extra de Vampiric Magic não exige sated.
 - **Choir of Blood:** sem restrição a ações de concentração.
+- **Silent Feeder:** o requisito alternativo vale também contra criaturas de quem o vampiro está hidden, com o teste do agarrado e +2; contra undetected, o Feed é sucesso automático.
+- **Predator's Approach:** pela Deception, o Feed não conta mais como o próximo ataque corpo a corpo do Feint.
+- **Stance of Death (Bone Corpse) e Deathly Deflection:** valem contra qualquer criatura drained, não só as drenadas pelo próprio Drain Qi.
 
 **Texto**
 
 - **Moon-Drinking Corpse e Formless Soul:** sem a referência à lenda no texto.
+- **Counteract:** o modificador e o grau de counteract das habilidades vampíricas ficam definidos uma vez na Dedication, e os feats deixam de repeti-los.
+- **Silent Feeder, Predator's Approach e Mystic Feed:** reescritos como requisitos alternativos do Feed.
 
 ## v1.1 → v1.2
 
