@@ -7,9 +7,10 @@
 **Feats novos**
 
 - **Linha do Bloodfiend (feats de arquétipo):** Coagulate (6), Hardblood Bulwark (12), Crimson Thorns (14) e An Unfamiliar Banquet (18).
-- **Linha do Vileblood (feats de arquétipo):** Open the Vein (4), Wrathful Specters (6), Bloodtinge (8), Defile (12) e Vile Martyrdom (16).
-- **Feats de ancestralidade do vetalarana:** Borrowed Face (9), Corpseless Mind (13) e Unseen Mind (17).
-- **Skill feats:** Leechcraft (2, Medicine, todas as linhagens menos o vetalarana), Starving Strength (4, expert em Athletics) Mirage Court (7, Vileblood, master em Deception ou Occultism) e Welcomed Embrace (7, Manipulative Charm, master em Diplomacy): Grapple com Diplomacy contra Will, com os traits emotion e mental; o Escape é contra o Diplomacy DC, e o Feed sobre a criatura agarrada assim também usa Diplomacy contra Will.
+- **Linha do Vileblood (feats de arquétipo):** Open the Vein (4), Wrathful Specters (6), Defile (12) e Vile Martyrdom (16).
+- **Bloodtinge (feat de ancestralidade 9, Vileblood):** na preparação diária, o vileblood damage pode passar a acid, cold, electricity ou void; resistência de metade do nível ao tipo do vileblood damage, fogo inclusive.
+- **Feats de ancestralidade do vetalarana:** Borrowed Face (9), Corpseless Mind (13) e Unseen Thoughts (17).
+- **Skill feats:** Leechcraft (2, Medicine, todas as linhagens menos o vetalarana), Starving Strength (4, expert em Athletics), Mirage Court (7, Vileblood, master em Deception ou Occultism) e Welcomed Embrace (7, Manipulative Charm, master em Diplomacy): Grapple com Diplomacy contra Will, com os traits emotion e mental; o Escape é contra o Diplomacy DC, e o Feed sobre a criatura agarrada assim também usa Diplomacy contra Will.
 
 **Mudanças de tipo ou nível**
 
@@ -17,7 +18,7 @@
 - **Vileblood:** de arquétipo 6 para ancestralidade 1 (moroi, nosferatu, strigoi e vrykolakas).
 - **Bloodforge:** de 6 para 4. O Blood Plate já é criado levantado.
 - **Hardblood Arts:** de 14 para 10. Exige Bloodforge e ganhou o trait flourish.
-- **Stolen Secrets:** de skill feat 2 para ancestralidade 1 do vetalarana, sem exigir Occultism. Os benefícios duram até a próxima preparação diária e se acumulam entre vítimas.
+- **Stolen Secrets:** de skill feat 2 para ancestralidade 1 do vetalarana, sem exigir Occultism. Os benefícios duram até a próxima preparação diária, e segredos novos substituem os antigos.
 - **Tongues of the Dead:** de skill feat 7 para 4. O texto foi simplificado: o Drain Thoughts num cadáver de até uma semana (um mês no master, qualquer idade no legendary) responde uma pergunta, dá os benefícios do Stolen Secrets a quem o tiver e conta como stupefied 1 para saciar.
 - **Mystic Feed:** de ancestralidade 5 para skill feat 2. O alcance sobe para 60 pés no master.
 
@@ -26,22 +27,50 @@
 - **Sated:** basta impor um total de drained ou stupefied igual ao valor máximo base do nível, numa criatura ou somando várias.
 - **Bloodshed:** o sangramento do próprio vampiro também conta.
 - **Bloodfiend:** sem Bloodmerge. **Blood Debt** adianta cargas em troca de 1d6 de bleed persistente por carga no próprio vampiro, com os dados somando ao sangramento que ele já tenha. **Bloodletting** gasta cargas num acerto com ataque desarmado da Dedication ou blood weapon para causar 1d6 de bleed persistente por carga. A cura e a redução de drained foram para o Coagulate.
-- **Vileblood:** define o **vileblood damage**, a régua da linha: 1d8 spirit com o trait unholy, mais 1d8 no 4 e a cada 4 níveis, até 6d8 no 20. Atinge também criaturas unholy; criaturas holy que o sofrem ficam sickened 1, em vez de levar dano dobrado. A retaliação virou o **Profane Spray**: dispara com crítico de melee Strike que cause dano contundente, perfurante ou cortante e aplica a régua como dano persistente; enquanto durar, o alvo não reduz o sickened, e quem morde o sangue fica sickened mesmo sem ser holy.
+- **Vileblood:** define o **vileblood damage**, a régua da linha: 1d8 fire com o trait unholy (o alvo leva spirit no lugar de fire quando for pior para ele, como na *blood flame*), mais 1d8 no 4 e a cada 4 níveis, até 6d8 no 20. Atinge também criaturas unholy; criaturas holy que o sofrem ficam sickened 1, em vez de levar dano dobrado. A retaliação virou o **Profane Spray**: dispara com crítico de melee Strike que cause dano contundente, perfurante ou cortante e aplica a régua como dano persistente; enquanto durar, o alvo não reduz o sickened, e quem morde o sangue fica sickened mesmo sem ser holy.
 - **Custo da linha do Vileblood:** os feats cobram uma rolagem dos dados da régua como dano cortante, reduzido por resistência.
 - **Profanate:** custa uma rolagem dos dados da régua por arma; a arma profanada tem alcance de 15 pés e o próximo acerto causa o vileblood damage. A escolha de tipo de dano passou para o Bloodtinge.
-- **Forgotten Sin:** custo de abertura com o dobro dos dados da régua por arma; o fogo em área usa o triplo dos dados; o alcance das armas profanadas sobe de 15 para 30 pés.
-- **Dawnblood:** ajustado à régua; de dia, o vileblood damage tem o trait holy e deixa sickened as criaturas unholy.
+- **Forgotten Sin:** custo de abertura com o dobro dos dados da régua por arma; a explosão em área causa o vileblood damage com o triplo dos dados; o alcance das armas profanadas sobe de 15 para 30 pés.
+- **Dawnblood:** de dia, o vampiro mantém o Vileblood e pode usar os feats que o exigem, como Profanate e Wrathful Specters, com as inversões: o vileblood damage tem o trait holy e deixa sickened as criaturas unholy.
 - **If You Acknowledge Any Gods…:** dispara ao sofrer dano que reduz o vampiro à metade do HP ou menos. O tamanho sobe uma categoria (até Huge) com +5 pés de alcance, ou o vampiro mantém o tamanho e ganha +30 de Speed. O +3 vale para ataque e dano com os desarmados da Dedication e para Athletics em Grapple e Feed. Sem restrição a ações de concentração e com fast healing normal. Enquanto não sated, quickened só para Feed. O uso extra de Vampiric Magic não exige sated.
 - **Choir of Blood:** sem restrição a ações de concentração.
 - **Silent Feeder:** o requisito alternativo vale também contra criaturas de quem o vampiro está hidden, com o teste do agarrado e +2; contra undetected, o Feed é sucesso automático.
 - **Predator's Approach:** pela Deception, o Feed não conta mais como o próximo ataque corpo a corpo do Feint.
 - **Stance of Death (Bone Corpse) e Deathly Deflection:** valem contra qualquer criatura drained, não só as drenadas pelo próprio Drain Qi.
+- **Skill feats:** todos os skill feats do vampiro ganharam o trait general, como os skill feats do sistema.
 
 **Texto**
 
-- **Moon-Drinking Corpse e Formless Soul:** sem a referência à lenda no texto.
+- **Moon-Drinking Corpse e Formless Soul:** ajuste de flavor.
 - **Counteract:** o modificador e o grau de counteract das habilidades vampíricas ficam definidos uma vez na Dedication, e os feats deixam de repeti-los.
 - **Silent Feeder, Predator's Approach e Mystic Feed:** reescritos como requisitos alternativos do Feed.
+
+### Werecreature
+
+**Feats novos**
+
+- **Bestial Snarl (skill feat 2, trained em Intimidation):** na forma híbrida, Demoralize sem a penalidade de idioma; contra quem viu o lobisomem usar Devour nas últimas 24 horas, bônus de circunstância de +1 a +4 conforme o rank em Intimidation.
+
+**Mudanças de regra**
+
+- **Gatilhos da frenzy:** o Change Shape não provoca mais Control Save. Sob a lua, o Control Save vem ao usar Devour, acertar um crítico com Strike corpo a corpo ou reduzir uma criatura a 0 HP com Strike corpo a corpo, no máximo um por rodada; se a frenzy vier, ela faz a troca de forma.
+- **Frenzy:** é um efeito curse, emotion, mental e primal, e o Control Save é o save contra ela. Efeitos que suprimem emotion, como *calm*, suprimem a frenzy.
+- **Fatigued:** ao fim da frenzy, fatigued sem duração fixa, em vez de 4d6 horas. O Change Shape não exige mais estar sem fatigued.
+- **Change Shape:** na forma híbrida, nenhuma ação linguistic; o Demoralize sofre a penalidade normal contra quem não entende o lobisomem.
+- **Bestial Magic:** derrubar uma criatura a 0 HP com magia sob a lua provoca Control Save.
+- **Feral Abandon:** ao trocar de forma, o lobisomem pode escolher entrar em frenzy.
+- **Unleashed Beast:** os Control Saves disparam mesmo sem lua.
+- **Cycle of Devouring:** a ação extra do quickened só serve para Devour; o Control Save por Devour repetido saiu.
+- **Monstrous Howl:** ignora a penalidade de idioma; com o Bestial Snarl, aplica o bônus dele contra todos os alvos.
+- **Dano e tamanho:** o bônus de status no dano corpo a corpo saiu da forma híbrida e passou para a frenzy. A frenzy não aumenta mais o tamanho nem o reach; a forma híbrida continua com um tamanho a mais.
+- **Siege Beast:** na frenzy, o tamanho sobe duas categorias em vez de uma.
+- **Howl at the Bloodmoon:** na bloodmoon frenzy, o tamanho passa a ser Gargantuan, com +10 pés de reach.
+- **One Beast:** leva o bônus de dano da frenzy para fora dela.
+- **Wererat (Skulker's Frame):** cada mudança de tamanho da forma híbrida e dos feats de werecreature é uma categoria menor.
+
+### Módulo
+
+- Correções de automação.
 
 ## v1.1 → v1.2
 
